@@ -1,0 +1,27 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.env/
+
+# ===== AI / ML =====
+*.pt
+*.h5
+*.onnx
+*.npy
+
+# ===== Dataset =====
+ai_server/face_recognition/dataset/
+
+# ===== Database =====
+*.db
+
+# ===== IDE =====
+.vscode/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
